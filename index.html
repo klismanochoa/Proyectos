@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini-Markerplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <h1>Mini-Markerplace</h1>
+      <div class="buscador">
+        <input id="buscar" type="text" placeholder="Buscar productos">
+    </div>
+    <div id="cart-counter">
+     <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-shopping-cart"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /><path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /><path d="M17 17h-11v-14h-2" /><path d="M6 5l14 1l-1 7h-13" /></svg> 
+     <span id="badge">0</span>
+    </div>
+   
+</header>
+<main class="catalogo">
+    <section id="productos" class="grid">
+        <article class="card">
+            <img src="https://picsum.photos/seed/cam1/300/200" alt="">
+            <h3>Zapatos nike</h3>
+            <p class="precio">$15</p>
+            <button class="add" data-nombre="Zapatos nike"data-precio="15">Añadir al carrito</button>
+        </article>
+        <article class="card">
+            <img src="https://picsum.photos/seed/cam1/300/200" alt="">
+            <h3>Zapatos pumas</h3>
+            <p class="precio">$35</p>
+            <button class="add" data-nombre="Zapatos nike"data-precio="35">Añadir al carrito</button>
+        </article>
+        <article class="card">
+            <img src="https://picsum.photos/seed/cam1/300/200" alt="">
+            <h3>Zapatos adidas</h3>
+            <p class="precio">$25</p>
+            <button class="add" data-nombre="Zapatos nike"data-precio="25">Añadir al carrito</button>
+        </article>
+    </section>
+</main>
+<aside id="panel" class="panel">
+    <h2>carrito</h2>
+    <ul id="carrito" class="lista"></ul>
+    <p id="total" class="total">Total: $0</p>
+    <button id="cerrar" class="cerrar">Cerrar</button>
+</aside>
+
+    <script src="app.js"></script>
+</body>
+</html>
